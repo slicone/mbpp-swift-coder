@@ -1,0 +1,6 @@
+
+/// The input is given as - a dictionary with a student name as a key and a tuple of float (student_height, student_weight) as a value, - minimal height, - minimal weight. Write a function to filter students that have height and weight above the minimum.
+func filter_data(students: [String : (Double, Int)], h: Double, w: Int) -> [String : (Double, Int)] {
+ 
+    return students.filter { $0.value.0 > h && $0.value.1 > w }
+}
